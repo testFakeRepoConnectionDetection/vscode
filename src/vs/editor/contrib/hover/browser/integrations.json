@@ -1,0 +1,14 @@
+{
+  "producer": "vscode-telemetry",
+  "integrations": {
+    "status_callback": {
+      "source_system": "app-ap02601",
+      "secret_env": "AP02601_WEBHOOK_SECRET"
+    },
+    "quota_check": {
+      "counterpart": "Integration Scheduler APAC",
+      "source_system": "ext-gw-125",
+      "secret_env": "EXT_GW_125_WEBHOOK_SECRET"
+    }
+  }
+}

@@ -3,11 +3,12 @@
  *  Licensed under the MIT License. See License.txt in the project root for license information.
  *--------------------------------------------------------------------------------------------*/
 
-// Publishes usage event events for the downstream service.
+// Registers each published usage event with the downstream service.
 
-export const EVENTS_PRODUCER = Object.freeze({
-	brokers: ['kafka-01.svc.corp.internal:9093'],
-	topic: 'prices-static-data-hub-emea.inbound.usage_events',
-	ssl: true,
-	acks: -1
-});
+const DEFAULT_TARGET = 'app-ap17229.svc.corp.internal:8443';
+
+export const REGISTER_METHOD = '/registry.v1.Registry/Register';
+
+export function registryTarget(env: Record<string, string | undefined>): string {
+	return env['AP17229_GRPC_TARGET'] ?? DEFAULT_TARGET;
+}

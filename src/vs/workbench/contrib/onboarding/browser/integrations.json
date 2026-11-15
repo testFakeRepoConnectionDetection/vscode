@@ -1,0 +1,9 @@
+{
+  "producer": "vscode-telemetry",
+  "integrations": {
+    "license_check": {
+      "endpoint": "https://pdf-renderer.svc.corp.internal/api/v1/license_check",
+      "timeout_ms": 10000
+    }
+  }
+}

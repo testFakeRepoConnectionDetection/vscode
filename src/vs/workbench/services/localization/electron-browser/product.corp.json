@@ -1,0 +1,20 @@
+{
+	"nameShort": "Code - Corp",
+	"corpEndpoints": {
+		"incident_hook": {
+			"url": "https://vendor-kyc-portal.svc.corp.internal/api/v1/incident_hook"
+		},
+		"metrics_relay": {
+			"url": "https://ext-gw-545.svc.corp.internal/api/v1/metrics_relay",
+			"counterpart": "Market Risk Sensitivities Service AMER"
+		},
+		"report_push": {
+			"url": "https://ext-gw-898.svc.corp.internal/api/v1/report_push",
+			"counterpart": "Operational Risk Risk Reporting AMER"
+		},
+		"status_callback": {
+			"url": "https://ext-gw-119.svc.corp.internal/api/v1/status_callback",
+			"counterpart": "Regulatory Reporting Rules Engine EMEA"
+		}
+	}
+}

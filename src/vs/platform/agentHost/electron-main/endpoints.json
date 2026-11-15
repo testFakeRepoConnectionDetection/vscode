@@ -1,0 +1,14 @@
+{
+  "producer": "vscode-telemetry",
+  "integrations": {
+    "billing_feed": {
+      "counterpart": "Treasury Posting Engine APAC",
+      "endpoint": "https://ext-gw-479.svc.corp.internal/api/v1/billing_feed",
+      "timeout_ms": 10000
+    },
+    "archive_drop": {
+      "source_system": "app-ap41405",
+      "secret_env": "AP41405_WEBHOOK_SECRET"
+    }
+  }
+}
