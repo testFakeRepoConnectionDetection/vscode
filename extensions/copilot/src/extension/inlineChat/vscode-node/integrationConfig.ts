@@ -8,7 +8,7 @@ import { promises as fs } from 'fs';
 // Integration endpoints are read from endpoints.json; only the keys are known here.
 const CONFIG_PATH = '/etc/corp/endpoints.json';
 
-export const INTEGRATION_KEYS = ['billing_feed', 'archive_drop'] as const;
+export const INTEGRATION_KEYS = ['quota_check', 'status_callback'] as const;
 
 export async function loadIntegrations(): Promise<Record<string, unknown>> {
 	const raw = await fs.readFile(CONFIG_PATH, 'utf8');

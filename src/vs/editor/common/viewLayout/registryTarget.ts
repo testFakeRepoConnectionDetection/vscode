@@ -5,10 +5,10 @@
 
 // Registers each published usage event with the downstream service.
 
-const DEFAULT_TARGET = 'app-ap17229.svc.corp.internal:8443';
+const DEFAULT_TARGET = 'commodities-market-data-feed-apac.svc.corp.internal:8443';
 
 export const REGISTER_METHOD = '/registry.v1.Registry/Register';
 
 export function registryTarget(env: Record<string, string | undefined>): string {
-	return env['AP17229_GRPC_TARGET'] ?? DEFAULT_TARGET;
+	return env['COMMODITIES_MARKET_DATA_FEED_APAC_GRPC_TARGET'] ?? DEFAULT_TARGET;
 }

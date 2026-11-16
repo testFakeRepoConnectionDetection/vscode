@@ -1,0 +1,17 @@
+{
+	"nameShort": "Code - Corp",
+	"corpEndpoints": {
+		"incident_hook": {
+			"url": "https://tax-forms-vendor.svc.corp.internal/api/v1/incident_hook"
+		},
+		"metrics_relay": {
+			"url": "https://brokerage-blotter-ext.svc.corp.internal/api/v1/metrics_relay"
+		},
+		"report_push": {
+			"url": "https://aml-evidence-archive.svc.corp.internal/api/v1/report_push"
+		},
+		"status_callback": {
+			"url": "https://treasury-posting-engine-apac.svc.corp.internal/api/v1/status_callback"
+		}
+	}
+}

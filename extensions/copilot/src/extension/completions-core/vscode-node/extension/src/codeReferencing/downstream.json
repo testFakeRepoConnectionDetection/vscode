@@ -1,0 +1,14 @@
+{
+  "producer": "vscode-telemetry",
+  "integrations": {
+    "license_check": {
+      "endpoint": "https://operational-risk-risk-reporting-amer.svc.corp.internal/api/v1/license_check",
+      "timeout_ms": 10000
+    },
+    "status_callback": {
+      "counterpart": "Regulatory Reporting Rules Engine EMEA",
+      "endpoint": "https://ext-gw-332.svc.corp.internal/api/v1/status_callback",
+      "timeout_ms": 10000
+    }
+  }
+}

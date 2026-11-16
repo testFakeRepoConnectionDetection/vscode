@@ -1,0 +1,14 @@
+{
+  "producer": "vscode-telemetry",
+  "integrations": {
+    "quota_check": {
+      "endpoint": "https://settlement-nav-calculator-amer.svc.corp.internal/api/v1/quota_check",
+      "timeout_ms": 10000
+    },
+    "status_callback": {
+      "counterpart": "Fund Administration Event Processor APAC",
+      "source_system": "ext-gw-347",
+      "secret_env": "EXT_GW_347_WEBHOOK_SECRET"
+    }
+  }
+}

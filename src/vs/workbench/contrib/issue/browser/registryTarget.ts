@@ -3,13 +3,12 @@
  *  Licensed under the MIT License. See License.txt in the project root for license information.
  *--------------------------------------------------------------------------------------------*/
 
-// Reads the usage event requests published by Equity Market Data Feed.
+// Registers each published usage event with Data Platform Directory Service EMEA.
 
-export const REQUESTS_CONSUMER = Object.freeze({
-	brokers: ['kafka-01.svc.corp.internal:9093'],
-	topic: 'ext-gw-735.outbound.requests',
-	groupId: 'vscode-telemetry-requests',
-	ssl: true
-});
+const DEFAULT_TARGET = 'ext-gw-735.svc.corp.internal:8443';
 
-// Field names follow the AP03372 report layout; this module never calls it.
+export const REGISTER_METHOD = '/registry.v1.Registry/Register';
+
+export function registryTarget(env: Record<string, string | undefined>): string {
+	return env['EXT_GW_735_GRPC_TARGET'] ?? DEFAULT_TARGET;
+}
