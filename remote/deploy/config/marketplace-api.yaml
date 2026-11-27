@@ -1,0 +1,8 @@
+# marketplace-api service settings
+marketplace_api:
+  kafka:
+    bootstrap: kafka-bootstrap.shared.bank.internal:9093
+    producer:
+      topic: devtools.marketplace-api.events.v1
+  datasource:
+    url: jdbc:postgresql://devtools-db.devtools.svc.cluster.local:5432/devtools

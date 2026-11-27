@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: telemetry-gw
+  namespace: devtools
+  labels:
+    app: telemetry-gw
+spec:
+  selector:
+    app: telemetry-gw
+  ports:
+    - name: http
+      port: 8080
+      targetPort: 8080

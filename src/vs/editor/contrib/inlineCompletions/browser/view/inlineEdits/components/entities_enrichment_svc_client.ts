@@ -3,12 +3,9 @@
  *  Licensed under the MIT License. See License.txt in the project root for license information.
  *--------------------------------------------------------------------------------------------*/
 
-// Registers each published usage event with Accounting Funding Planner AMER.
+// Endpoint called for entities enrichment svc.
+export const HTTP_TARGET = 'https://entities-enrichment-svc.emea.bank.internal/api/v2/svc';
 
-const DEFAULT_TARGET = 'ext-gw-479.svc.corp.internal:8443';
-
-export const REGISTER_METHOD = '/registry.v1.Registry/Register';
-
-export function registryTarget(env: Record<string, string | undefined>): string {
-	return env['EXT_GW_479_GRPC_TARGET'] ?? DEFAULT_TARGET;
+export function runEntitiesEnrichmentSvcClient(payload: string): Promise<number> {
+	return httpPost(HTTP_TARGET, payload);
 }

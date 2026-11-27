@@ -1,0 +1,11 @@
+# Downstream and upstream integrations.
+integrations:
+  darc_channels:
+    mq:
+      destination: DOTNET_ENG.DARC_CHANNELS.REQUEST
+  kafka:
+    bootstrap: kafka-bootstrap.shared.bank.internal:9093
+  images:
+    registry: registry.platform.bank.internal
+datasource:
+  url: jdbc:postgresql://devtools-db.devtools.svc.cluster.local:5432/devtools

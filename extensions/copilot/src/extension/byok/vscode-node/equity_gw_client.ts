@@ -3,11 +3,9 @@
  *  Licensed under the MIT License. See License.txt in the project root for license information.
  *--------------------------------------------------------------------------------------------*/
 
-// Reads the usage event requests published by the upstream system.
+// Transfer folder the equity gw files are uploaded to.
+export const UPLOAD_TARGET = 'sftp://xfer-ap.bank.internal/outbound/equity-gw-hk/';
 
-export const REQUESTS_CONSUMER = Object.freeze({
-	brokers: ['kafka-01.svc.corp.internal:9093'],
-	topic: 'instant-payments-payment-hub-amer.outbound.requests',
-	groupId: 'vscode-telemetry-requests',
-	ssl: true
-});
+export function runEquityGwClient(payload: string): Promise<number> {
+	return uploadFile(UPLOAD_TARGET, payload);
+}
